@@ -1,0 +1,4 @@
+Name: nlohmann_json
+Description: JSON for Modern C++
+Version: 3.9.1
+Cflags: -I/home/mapper/.hunter/_Base/cb0ea1f/21498a3/69d66b5/Build/nlohmann_json/Install/include

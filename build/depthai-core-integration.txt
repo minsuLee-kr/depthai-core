@@ -1,0 +1,13 @@
+
+-D'DEPTHAI_TARGET_CORE'
+-D'JSON_USE_IMPLICIT_CONVERSIONS=1'
+
+    
+-I'/home/mapper/depthai-core/include'
+-I'/home/mapper/depthai-core/shared/depthai-shared/include'
+-I'/home/mapper/depthai-core/shared/depthai-bootloader-shared/include'
+-I'/home/mapper/depthai-core/shared/depthai-shared/3rdparty'
+-I'/home/mapper/.hunter/_Base/cb0ea1f/21498a3/69d66b5/Install/include'
+-I'/home/mapper/.hunter/_Base/cb0ea1f/21498a3/69d66b5/Install/include'
+-I'/home/mapper/.hunter/_Base/cb0ea1f/21498a3/69d66b5/Install/include'
+-I'/home/mapper/.hunter/_Base/cb0ea1f/21498a3/69d66b5/Install/include'

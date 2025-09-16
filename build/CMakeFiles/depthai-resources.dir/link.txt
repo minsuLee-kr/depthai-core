@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdepthai-resources.a "CMakeFiles/depthai-resources.dir/__cmrc_depthai-resources/lib.cpp.o" "CMakeFiles/depthai-resources.dir/__cmrc_depthai-resources/intermediate/depthai-device-fwp-24a3b465b979de3f69410cd225914d8bd029f3ba.tar.xz.cpp.o" "CMakeFiles/depthai-resources.dir/__cmrc_depthai-resources/intermediate/depthai-bootloader-fwp-0.0.28.tar.xz.cpp.o"
+/usr/bin/ranlib libdepthai-resources.a
